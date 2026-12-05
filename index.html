@@ -101,20 +101,20 @@ details[open] .chev{transform:rotate(180deg)}
 <img src="assets/family.webp" alt="परिवार के साथ बगीचे में खेलते दादा-दादी" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
 <div style="position: absolute; left: 20px; bottom: 20px; right: 20px; padding: 18px 20px; border-radius: 18px; background: rgba(3,53,138,0.92); color: #ffffff; font-weight: 800; font-size: 22px; line-height: 1.35" class="ctab">अपनों के हर पल के लिए,<br><span style="color: #FFC43D">आज ही जाँच कराएँ</span></div>
 </div>
-<form id="book-form" class="bform" style="flex: 1 1 400px; min-width: 0; padding: 26px; border-radius: 0 28px 28px 0; background: #ffffff; display: flex; flex-direction: column; gap: 12px; border: 1px solid #cfd9e8">
+<form class="bform" style="flex: 1 1 400px; min-width: 0; padding: 26px; border-radius: 0 28px 28px 0; background: #ffffff; display: flex; flex-direction: column; gap: 12px; border: 1px solid #cfd9e8">
 <div class="fh" style="font-weight: 800; font-size: 26px; color: #03358A">अपॉइंटमेंट बुक करें</div>
 <label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 15px">मरीज़ का नाम
-<input type="text" id="f-name" name="name" autocomplete="name" placeholder="जैसे: रमेश शर्मा" style="min-height: 46px; padding: 0 14px; border-radius: 12px; border: 1px solid #b9c6dd; font-size: 16px">
+<input type="text" class="f-name" name="name" autocomplete="name" placeholder="जैसे: रमेश शर्मा" style="min-height: 46px; padding: 0 14px; border-radius: 12px; border: 1px solid #b9c6dd; font-size: 16px">
 </label>
 <label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 15px">मोबाइल नंबर
-<input type="tel" id="f-phone" name="phone" inputmode="numeric" autocomplete="tel" placeholder="10 अंकों का नंबर" style="min-height: 46px; padding: 0 14px; border-radius: 12px; border: 1px solid #b9c6dd; font-size: 16px">
+<input type="tel" class="f-phone" name="phone" inputmode="numeric" autocomplete="tel" placeholder="10 अंकों का नंबर" style="min-height: 46px; padding: 0 14px; border-radius: 12px; border: 1px solid #b9c6dd; font-size: 16px">
 </label>
 <label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 15px">शहर
-<select id="f-city" name="city" style="min-height: 46px; padding: 0 12px; border-radius: 12px; border: 1px solid #b9c6dd; background: #ffffff; font-size: 16px">
+<select class="f-city" name="city" style="min-height: 46px; padding: 0 12px; border-radius: 12px; border: 1px solid #b9c6dd; background: #ffffff; font-size: 16px">
 <option value="आगरा">आगरा</option><option value="फ़िरोज़ाबाद">फ़िरोज़ाबाद</option><option value="मथुरा">मथुरा</option><option value="भरतपुर">भरतपुर</option><option value="धौलपुर">धौलपुर</option><option value="अन्य">अन्य</option>
 </select>
 </label>
-<a id="f-send" href="https://wa.me/919458023764" style="display: inline-flex; justify-content: center; align-items: center; gap: 10px; min-height: 48px; border-radius: 999px; background: #1f9d55; color: #ffffff; font-weight: 700; font-size: 15px; text-decoration: none"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9"></path><path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1"></path></svg>WhatsApp पर भेजें</a>
+<a class="f-send" href="https://wa.me/919458023764" style="display: inline-flex; justify-content: center; align-items: center; gap: 10px; min-height: 48px; border-radius: 999px; background: #1f9d55; color: #ffffff; font-weight: 700; font-size: 15px; text-decoration: none"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9"></path><path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1"></path></svg>WhatsApp पर भेजें</a>
 </form>
 </div>
 </section><section id="signs" style="background: #e4ebf5"><div class="sec" style="max-width: 1160px; margin: 0 auto; padding: 52px 20px"><div style="text-align: center; display: flex; flex-direction: column; align-items: center"><div style="display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; letter-spacing: 1px; color: #03358A"><span style="width: 24px; height: 3px; border-radius: 2px; background: #FFC43D"></span>पहचानिए</div><h2 class="h2" style="margin: 8px 0 0; font-size: 30px; line-height: 1.25; font-weight: 800; color: #0d1b3a">क्या घर में किसी के साथ ऐसा होता है?</h2><p class="lead" style="margin: 8px 0 0; font-size: 16px; line-height: 1.6; color: #45536f; max-width: 640px">ये मोतियाबिंद के संकेत हो सकते हैं।</p></div>
@@ -202,7 +202,30 @@ details[open] .chev{transform:rotate(180deg)}
 <details class="faqi" style="border-radius: 18px; background: #ffffff; border: 1px solid #cfd9e8; overflow: hidden"><summary class="fq" style="width: 100%; min-height: 52px; padding: 12px 18px; display: flex; align-items: center; justify-content: space-between; gap: 16px; background: transparent; border: 0; cursor: pointer; font: inherit; font-weight: 700; font-size: 17px; color: #0d1b3a; text-align: left; list-style: none">OPD कब खुली रहती है?<span class="chev" style="flex: none; color: #03358A"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6l6 -6"></path></svg></span></summary><div class="fa" style="padding: 0 20px 20px; font-size: 16px; line-height: 1.7; color: #45536f">सोमवार–शनिवार सुबह 9 से शाम 7, रविवार सुबह 9 से दोपहर 3।</div></details>
 
 </div>
-</div></div></section><footer style="background: #021f57; color: #b9c8e6">
+</div></div></section><section id="book2" style="background: #03358A">
+<div class="sec" style="max-width: 1160px; margin: 0 auto; padding: 52px 20px; display: flex; flex-wrap: wrap; gap: 28px; align-items: center">
+<div style="flex: 1 1 360px; min-width: 0; color: #ffffff">
+<div style="display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; letter-spacing: 1px; color: #FFC43D"><span style="width: 24px; height: 3px; border-radius: 2px; background: #FFC43D"></span>अपॉइंटमेंट</div>
+<h2 class="h2" style="margin: 8px 0 0; font-size: 30px; line-height: 1.25; font-weight: 800; color: #ffffff">आज ही जाँच का समय लें</h2>
+<p class="lead" style="margin: 8px 0 0; font-size: 16px; line-height: 1.6; color: #d4def2; max-width: 640px">नाम, नंबर और शहर भरें। WhatsApp पर हमारी टीम आपको OPD का समय बताएगी।</p>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 10px"><div class="chip" style="display: flex; align-items: center; gap: 10px; padding: 8px 14px; border-radius: 14px; background: rgba(255,255,255,0.1)"><span style="color: #FFC43D"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0"></path><path d="M12 7v5l3 3"></path></svg></span><span style="font-weight: 600; font-size: 14px">सोम–शनि 9–7 · रवि 9–3</span></div><div class="chip" style="display: flex; align-items: center; gap: 10px; padding: 8px 14px; border-radius: 14px; background: rgba(255,255,255,0.1)"><span style="color: #FFC43D"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2"></path></svg></span><span style="font-weight: 600; font-size: 14px">0562-4301773</span></div></div>
+</div>
+<form class="bform2" style="flex: 1 1 400px; min-width: 0; padding: 26px; border-radius: 24px; background: #ffffff; display: flex; flex-direction: column; gap: 12px; box-shadow: 0 20px 40px rgba(0,10,40,0.25)">
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 15px">मरीज़ का नाम
+<input type="text" class="f-name" name="name" autocomplete="name" placeholder="जैसे: रमेश शर्मा" style="min-height: 46px; padding: 0 14px; border-radius: 12px; border: 1px solid #b9c6dd; font-size: 16px">
+</label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 15px">मोबाइल नंबर
+<input type="tel" class="f-phone" name="phone" inputmode="numeric" autocomplete="tel" placeholder="10 अंकों का नंबर" style="min-height: 46px; padding: 0 14px; border-radius: 12px; border: 1px solid #b9c6dd; font-size: 16px">
+</label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 15px">शहर
+<select class="f-city" name="city" style="min-height: 46px; padding: 0 12px; border-radius: 12px; border: 1px solid #b9c6dd; background: #ffffff; font-size: 16px">
+<option value="आगरा">आगरा</option><option value="फ़िरोज़ाबाद">फ़िरोज़ाबाद</option><option value="मथुरा">मथुरा</option><option value="भरतपुर">भरतपुर</option><option value="धौलपुर">धौलपुर</option><option value="अन्य">अन्य</option>
+</select>
+</label>
+<a class="f-send" href="https://wa.me/919458023764" style="display: inline-flex; justify-content: center; align-items: center; gap: 10px; min-height: 48px; border-radius: 999px; background: #1f9d55; color: #ffffff; font-weight: 700; font-size: 15px; text-decoration: none"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9"></path><path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1"></path></svg>WhatsApp पर भेजें</a>
+</form>
+</div>
+</section><footer style="background: #021f57; color: #b9c8e6">
 <div style="max-width: 1200px; margin: 0 auto; padding: 28px 20px 28px; display: flex; flex-wrap: wrap; gap: 20px; justify-content: space-between; align-items: center">
 <div style="display: flex; align-items: center; gap: 12px"><img src="assets/logo.jpg" alt="" style="width: 44px; height: 44px; border-radius: 50%"><div style="font-weight: 800; color: #ffffff">निधि आई हॉस्पिटल, शाहगंज, आगरा</div></div>
 <div style="flex: 1 1 420px; font-size: 13px; line-height: 1.7">*कार्ड पर कैशलेस इलाज नियम व शर्तों के अनुसार। लक्षण और प्रक्रिया वाले चित्र केवल समझाने के लिए हैं। यह पेज जानकारी के लिए है; जाँच के लिए डॉक्टर से मिलें।</div>
@@ -218,13 +241,16 @@ details[open] .chev{transform:rotate(180deg)}
 
 <script>
 (function(){
-  var f=document.getElementById('book-form'), a=document.getElementById('f-send');
-  function link(){
-    var n=document.getElementById('f-name').value||'-', p=document.getElementById('f-phone').value||'-', c=document.getElementById('f-city').value;
-    a.href='https://wa.me/919458023764?text='+encodeURIComponent('नमस्ते, मोतियाबिंद की जाँच के लिए अपॉइंटमेंट चाहिए।\nनाम: '+n+'\nफ़ोन: '+p+'\nशहर: '+c);
-  }
-  f.addEventListener('input',link); f.addEventListener('change',link); f.addEventListener('submit',function(e){e.preventDefault();link();window.location.href=a.href;});
-  link();
+  document.querySelectorAll('form').forEach(function(f){
+    var a=f.querySelector('.f-send'); if(!a) return;
+    function link(){
+      var n=f.querySelector('.f-name').value||'-', p=f.querySelector('.f-phone').value||'-', c=f.querySelector('.f-city').value;
+      a.href='https://wa.me/919458023764?text='+encodeURIComponent('नमस्ते, मोतियाबिंद की जाँच के लिए अपॉइंटमेंट चाहिए।\nनाम: '+n+'\nफ़ोन: '+p+'\nशहर: '+c);
+    }
+    f.addEventListener('input',link); f.addEventListener('change',link);
+    f.addEventListener('submit',function(e){e.preventDefault();link();window.location.href=a.href;});
+    link();
+  });
 })();
 </script>
 </body>
